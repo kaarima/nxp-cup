@@ -1,0 +1,23 @@
+# Build outputs / IDE artifacts
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.sbr
+*.out
+
+*.swp
+*.tmp
+
+# Eclipse / S32DS (if present in your workspace)
+.metadata/
+.settings/
+.cproject
+.project
+.classpath
+bin/
+Debug/
+Release/
+
