@@ -6,10 +6,11 @@ This repository contains a modular embedded C implementation for a lane-followin
 - Steering servo (angle command in degrees)
 - DC motor PWM (duty command in `0..1000`)
 - Optional encoders (hook points provided, not enabled by default)
+- <img width="600" height="515" alt="image" src="https://github.com/user-attachments/assets/134f47cb-2e34-44bd-a8bb-7d0425792c90" />
+
 
 ## Code Layout
-- `include/app_config.h`: tunable constants<img width="600" height="515" alt="image" src="https://github.com/user-attachments/assets/134f47cb-2e34-44bd-a8bb-7d0425792c90" />
-
+- `include/app_config.h`: tunable constants
 - `src/pixy2_uart.c`: Pixy2 UART request/response + parsers
 - `src/lane_perception.c`: lane center (CCC left/right) + curvature proxy (Line vector)
 - `src/steering_controller.c`: predictive PD steering with smoothing + rate limiting
